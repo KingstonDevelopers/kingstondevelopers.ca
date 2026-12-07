@@ -1,0 +1,13 @@
+{
+  "name": "kingstondevelopers.ca",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "build": "eleventy --input=./src --output=./dist",
+    "dev": "eleventy --input=./src --output=./dist --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "wrangler": "^4.171.0"
+  }
+}

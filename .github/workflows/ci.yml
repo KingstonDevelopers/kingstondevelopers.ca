@@ -38,4 +38,4 @@ jobs:
           apiToken: ${{ secrets.CF_API_TOKEN }}
           accountId: ${{ secrets.CF_ACCOUNT_ID }}
           packageManager: pnpm
-          command: pages deploy ./dist --project-name=kingston-developers
+          command: deploy

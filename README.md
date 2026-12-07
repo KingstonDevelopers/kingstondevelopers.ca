@@ -1,7 +1,8 @@
 ### Developing
 
 This project uses `@11ty/eleventy` to create a statically generated site and
-`pnpm` as its package manager.
+`pnpm` as its package manager. It is deployed to Cloudflare Workers as static
+assets; pushes to `main` deploy automatically.
 
 Run `pnpm install`, then use `pnpm build` to generate a production ready build,
 or `pnpm dev` to run a local web server that also watches for updates to files.
